@@ -9,7 +9,7 @@ TabPilot 是 Chrome 側邊欄 AI 助手，支援自備 API key（BYOK）。可�
 
 ## 下載與安裝
 
-1. 從 [Releases](https://github.com/chingnami/TabPilot-Extension/releases/latest) 下載 `TabPilot-v0.3.1.zip`。
+1. 從 [Releases](https://github.com/chingnami/TabPilot-Extension/releases) 下載 `TabPilot-v0.3.1.zip`。
 2. 解壓 ZIP，得到 `TabPilot` 資料夾；內有 `manifest.json`。
 3. 在 Chrome 開啟 `chrome://extensions/`，開啟 **開發人員模式**。
 4. 按 **載入未封裝項目（Load unpacked）**，選取該 `TabPilot` 資料夾。
